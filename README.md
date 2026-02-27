@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
+  <h2>Hi, I'm Sandro</h2>
+</div>
 
-<!--
-**SandJunior/SandJunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- B.Sc. in Computer Science (ongoing) 
+- Currently studying front-end development and its techniques
+- Insterests: Digital Identity and UI Aesthetics, Game Design
 
-Here are some ideas to get you started:
+![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=E60012)
+![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=c%2B%2B&logoColor=E60012)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=E60012)
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contact: sandrojunior00@hotmail.com
